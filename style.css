@@ -20,6 +20,14 @@ nav.links{display:flex;gap:18px;flex-wrap:wrap}
 nav.links a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px}
 nav.links a:hover{text-decoration:underline}
 
+/* Game tabs */
+.tabs{display:flex;gap:12px;margin:2px 0 10px}
+.tab{flex:1;display:flex;align-items:center;gap:12px;padding:10px 14px 10px 10px;border-radius:18px;background:rgba(255,255,255,.6);
+  text-decoration:none;color:var(--ink);font-weight:800;font-size:18px;border:3px solid transparent;min-height:64px;transition:background .15s}
+.tab:hover{background:#fff}
+.tab img{width:40px;height:40px;border-radius:10px;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.tab[aria-current=page]{background:#fff;border-color:var(--ink);box-shadow:0 4px 0 var(--ink)}
+
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:26px 0 54px}
 .hero h1{font-size:clamp(40px,6vw,66px);line-height:1.02;margin:10px 0 14px;letter-spacing:-.5px}
 .hero h1 span{color:var(--red)}
@@ -77,6 +85,9 @@ footer a{color:var(--soft);margin:0 8px;font-weight:700}
   .shot,.shot2{transform:none}
 }
 @media (max-width:560px){
+  .tabs{gap:8px}
+  .tab{flex-direction:column;justify-content:center;gap:6px;padding:10px 6px;font-size:13px;text-align:center;line-height:1.15}
+  .tab img{width:44px;height:44px}
   body{font-size:17px}
   .grid{grid-template-columns:1fr}
   header.top{flex-direction:column;align-items:flex-start;gap:8px}
