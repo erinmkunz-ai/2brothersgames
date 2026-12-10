@@ -95,3 +95,5 @@ footer a{color:var(--soft);margin:0 8px;font-weight:700}
   nav.links a{font-size:15px}
   .brand{font-size:19px}
 }
+.card .price{font-size:34px;font-weight:700;color:var(--ink,#222);margin:2px 0 6px}
+.note.center{text-align:center;max-width:720px;margin:18px auto 0}
