@@ -33,4 +33,4 @@ Other files:
 
 ## When the apps are live
 
-Each game page has a "Coming soon on the App Store" button (look for the comment above `id="appstore"`). When a game is in the App Store, change its button to a link to the game's App Store page and remove the `soon` class. Do the same for the "Coming soon" text near the bottom of the page.
+Each game page has a "Coming soon on the App Store" button (look for the "App Store button" comment just above it). When a game is in the App Store, change its button to a link to the game's App Store page and remove the `soon` class. Do the same for the "Coming soon" text near the bottom of the page.
