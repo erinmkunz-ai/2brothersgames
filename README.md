@@ -14,6 +14,7 @@ Hosted on GitHub Pages from the `main` branch. Pushing to `main` publishes the s
 - `support.html`: help for each game and how to contact us
 - `privacy.html`: privacy policy for all four games (the three children's games follow COPPA and the Kids category rules; Protocol: Purge has its own section)
 - `terms.html`: terms of service for all four games
+- `help/purge/`: how to win each Protocol: Purge mission; the game's HELP button opens `help/purge/<mission>.html`, for example `1-04.html`. These pages are generated, so don't edit them by hand: run `YouTube/make_site_pages.py` in the Protocol: Purge project. Once a mission has a video, its page goes straight on to YouTube.
 
 Other files:
 
@@ -27,7 +28,7 @@ Other files:
 - **The privacy policy must match what the games do.** It lists every gameplay stat the games send, through the Cloudflare relay to Plausible, and everything they save on the device. If a game starts sending or saving something new, update the policy first.
 - **Change the date when the policy or terms change.** Update the "Effective" date at the top of `privacy.html` or `terms.html`, because both pages promise to.
 - **No cookies, analytics, ads, tracking, forms or scripts on this website.** The privacy policy says so.
-- **The games link only to this website**, to `privacy.html` and to the site itself, behind a parent lock. Keep those addresses working.
+- **The games link only to this website.** The children's games link to `privacy.html` and the site itself, behind a parent lock. Protocol: Purge also links to `support.html`, `terms.html` and `help/purge/`. Keep those addresses working.
 - **American spelling and dates**, for example "color", "license" and "December 16, 2026".
 - **Name the company as 2 Brothers Games LLC.** Contact email: hello@2brothersgames.com.
 - **Write for parents.** Keep it warm and plain, and make sure each page reads well on a phone, an iPad and a computer.
