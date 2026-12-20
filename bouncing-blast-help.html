@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bouncing Blast help videos · 2 Brothers Games LLC</title>
+<meta name="description" content="Short videos that show how to win levels 1 to 100 of Bouncing Blast, on iPhone and iPad.">
+<meta property="og:title" content="Bouncing Blast help videos">
+<meta property="og:description" content="Short videos that show how to win levels 1 to 100 of Bouncing Blast, on iPhone and iPad.">
+<meta property="og:image" content="https://2brothersgames.com/img/bb-play.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:10px;margin:18px 0 0;padding:0;list-style:none}
+  .levels a,.levels span{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;font-weight:800;text-decoration:none}
+  .levels a{background:var(--yellow);color:var(--ink)} .levels span{background:#eef3f8;color:#66718a}
+  .pick{display:flex;gap:10px;margin:16px 0 0;flex-wrap:wrap} .pick a{padding:10px 18px;border-radius:14px;background:#eef3f8;color:var(--ink);font-weight:800;text-decoration:none} .pick a[aria-current=true]{background:var(--ink);color:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="img/logo-horizontal.svg" alt="2 Brothers Games" width="250" height="64"></a>
+    <nav class="links">
+      <a href="about.html">About</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+  <nav class="tabs" aria-label="Our games">
+      <a class="tab" href="index.html"><img src="img/icon.png" alt="" width="40" height="40"><span>Brick Town Smash</span></a>
+      <a class="tab" href="doodle-dash.html"><img src="img/icon-doodle-dash.png" alt="" width="40" height="40"><span>Doodle Dashing</span></a>
+      <a class="tab" href="bouncing-blast.html" aria-current="page"><img src="img/icon-bouncing-blast.png" alt="" width="40" height="40"><span>Bouncing Blast</span></a>
+      <a class="tab" href="protocol-purge.html"><img src="img/icon-protocol-purge.png" alt="" width="40" height="40"><span>Protocol: Purge</span></a>
+  </nav>
+
+  <main>
+    <div class="doc">
+      <h1 id="title">Bouncing Blast help videos</h1>
+      <p id="note">Stuck on a level? Pick it below to watch how to win. The videos are on YouTube.</p>
+      <p id="go" hidden><a class="btn play" id="watch" href="#">Watch on YouTube</a></p>
+      <p>The levels are different on iPhone and iPad, so choose the one you play on. Each video shows both.</p>
+      <div class="pick"><a id="iphone" href="?on=iphone">iPhone</a><a id="ipad" href="?on=ipad">iPad</a></div>
+      <ul class="levels" id="levels"></ul>
+      <noscript><p>Please turn on JavaScript to see the list of videos.</p></noscript>
+    </div>
+  </main>
+
+  <footer>
+    <div><a href="about.html">About us</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="support.html">Support</a></div>
+    <p>© 2026 2 Brothers Games LLC. Brick Town Smash, Doodle Dashing, Bouncing Blast and Protocol: Purge are original games made by 2 Brothers Games LLC.</p>
+  </footer>
+</div>
+<script src="bouncing-blast-videos.js"></script>
+<script>
+// The Help button in the app opens this page as ?level=12&on=iphone (or ipad). If the level's video is
+// listed in bouncing-blast-videos.js, go straight to it; otherwise say it's coming.
+(function () {
+  var q = new URLSearchParams(location.search), level = parseInt(q.get('level'), 10), $ = function (id) { return document.getElementById(id); };
+  var on = q.get('on') === 'ipad' || (!q.get('on') && /iPad|Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1) ? 'ipad' : 'iphone';
+  function link(n) {
+    var v = BB_VIDEOS[n];
+    if (!v || !/^[\w-]{11}$/.test(v.id || '')) return null;
+    return 'https://www.youtube.com/watch?v=' + v.id + (on === 'ipad' ? '&t=' + v.ipadAt + 's' : '');
+  }
+  $(on).setAttribute('aria-current', 'true');
+  if (level >= 1 && level <= 100) {
+    var to = link(level);
+    document.title = 'Bouncing Blast level ' + level + ' help';
+    $('title').textContent = 'How to win level ' + level;
+    ['iphone', 'ipad'].forEach(function (d) { $(d).href = '?level=' + level + '&on=' + d; });
+    if (to) { $('note').textContent = 'Opening the video on YouTube…'; $('watch').href = to; $('go').hidden = false; if (!q.get('stay')) location.replace(to); }
+    else $('note').textContent = 'The video for this level is coming soon. Please check back!';
+  }
+  for (var n = 1; n <= 100; n++) {
+    var li = document.createElement('li'), url = link(n), el = document.createElement(url ? 'a' : 'span');
+    el.textContent = n; if (url) { el.href = url; el.setAttribute('aria-label', 'Level ' + n); }
+    li.appendChild(el); $('levels').appendChild(li);
+  }
+})();
+</script>
+</body>
+</html>
