@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bouncing Blast help videos · 2 Brothers Games LLC</title>
-<meta name="description" content="Short videos that show how to win levels 1 to 150 of Bouncing Blast, on iPhone and iPad.">
+<meta name="description" content="Short videos that show how to win levels 1 to 200 of Bouncing Blast, on iPhone and iPad.">
 <meta property="og:title" content="Bouncing Blast help videos">
-<meta property="og:description" content="Short videos that show how to win levels 1 to 150 of Bouncing Blast, on iPhone and iPad.">
+<meta property="og:description" content="Short videos that show how to win levels 1 to 200 of Bouncing Blast, on iPhone and iPad.">
 <meta property="og:image" content="https://2brothersgames.com/img/bb-play.jpg">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -66,7 +66,7 @@
     return 'https://www.youtube.com/watch?v=' + v.id + (on === 'ipad' ? '&t=' + v.ipadAt + 's' : '');
   }
   $(on).setAttribute('aria-current', 'true');
-  if (level >= 1 && level <= 150) {
+  if (level >= 1 && level <= 200) {
     var to = link(level);
     document.title = 'Bouncing Blast level ' + level + ' help';
     $('title').textContent = 'How to win level ' + level;
@@ -74,7 +74,7 @@
     if (to) { $('note').textContent = 'Opening the video on YouTube…'; $('watch').href = to; $('go').hidden = false; if (!q.get('stay')) location.replace(to); }
     else $('note').textContent = 'The video for this level is coming soon. Please check back!';
   }
-  for (var n = 1; n <= 150; n++) {
+  for (var n = 1; n <= 200; n++) {
     var li = document.createElement('li'), url = link(n), el = document.createElement(url ? 'a' : 'span');
     el.textContent = n; if (url) { el.href = url; el.setAttribute('aria-label', 'Level ' + n); }
     li.appendChild(el); $('levels').appendChild(li);
