@@ -20,7 +20,8 @@ Other files:
 
 - `style.css`: the look of every page
 - `img/`: screenshots, app icons and the 2 Brothers Games logo (`logo-stacked.svg`, `logo-horizontal.svg`)
-- `video/`: a short clip of real play for each game page, with the still picture shown before it plays. The clips have no sound track, and only play when tapped
+- `video/`: a short clip of real play for each game page, with the still picture shown before it plays. The clips have no sound track
+- `clips.js`: plays a clip while it is on screen and pauses it when scrolled away. It does nothing else, and leaves the clip waiting for a tap when the device is set to reduce motion
 - `apple-touch-icon.png`: the icon used when the site is saved to a home screen
 
 ## Rules for the site
@@ -28,7 +29,7 @@ Other files:
 - **Keep it true to the games.** When a game changes, check its page, `support.html`, `privacy.html` and `terms.html` still describe it correctly, including prices, settings and what it saves.
 - **The privacy policy must match what the games do.** It lists every gameplay stat the games send, through the Cloudflare relay to Plausible, and everything they save on the device. If a game starts sending or saving something new, update the policy first.
 - **Change the date when the policy or terms change.** Update the "Effective" date at the top of `privacy.html` or `terms.html`, because both pages promise to.
-- **No cookies, analytics, ads, tracking, forms or scripts on this website.** The privacy policy says so.
+- **No cookies, analytics, ads, tracking or forms on this website.** The privacy policy says so. The only scripts are our own small ones (`clips.js`, and the Bouncing Blast help page), and they never collect, save or send anything.
 - **The games link only to this website.** The children's games link to `privacy.html` and the site itself, behind a parent lock. Protocol: Purge also links to `support.html`, `terms.html` and `help/purge/`. Keep those addresses working.
 - **American spelling and dates**, for example "color", "license" and "December 16, 2026".
 - **Name the company as 2 Brothers Games LLC.** Contact email: hello@2brothersgames.com.
