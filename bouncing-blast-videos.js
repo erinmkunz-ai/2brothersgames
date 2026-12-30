@@ -401,4 +401,5 @@ var BB_VIDEOS = {
   397: { id: 'EraIoQwpRJk', ipadAt: 31 },
   398: { id: 'hH-BJ8jgRm8', ipadAt: 26 },
   400: { id: '67zKr9EDsCw', ipadAt: 31 },
+  399: { id: 'kFEOmI-ygz0', ipadAt: 35 },
 };
