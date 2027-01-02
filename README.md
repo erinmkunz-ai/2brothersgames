@@ -1,6 +1,6 @@
 # 2 Brothers Games website
 
-The website of 2 Brothers Games LLC at https://2brothersgames.com/, for our four games: Brick Town Smash, Doodle Dashing and Bouncing Blast (children's games, App Store Kids category), and Protocol: Purge (for older players, not a Kids category app).
+The website of 2 Brothers Games LLC at https://2brothersgames.com/, for our five games: Brick Town Smash, Doodle Dashing and Bouncing Blast (children's games, App Store Kids category), and Protocol: Purge and Sinbreaker (for older players, not Kids category apps; Sinbreaker is not out yet).
 
 Hosted on GitHub Pages from the `main` branch. Pushing to `main` publishes the site, usually within a minute or two. The custom domain is set by `CNAME`; do not delete or change it. Plain HTML and one stylesheet, with no build step.
 
@@ -10,6 +10,7 @@ Hosted on GitHub Pages from the `main` branch. Pushing to `main` publishes the s
 - `doodle-dash.html`: Doodle Dashing
 - `bouncing-blast.html`: Bouncing Blast
 - `protocol-purge.html`: Protocol: Purge (for older players; written for players rather than parents, and its purchases have no parent lock)
+- `sinbreaker.html`: Sinbreaker (for older players; coming soon. Its privacy, terms and support sections still need adding before it launches)
 - `about.html`: about us
 - `support.html`: help for each game and how to contact us
 - `privacy.html`: privacy policy for all four games (the three children's games follow COPPA and the Kids category rules; Protocol: Purge has its own section)

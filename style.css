@@ -93,10 +93,11 @@ footer a{color:var(--soft);margin:0 8px;font-weight:700}
   .grid{grid-template-columns:1fr 1fr}
   .lands{grid-template-columns:1fr 1fr}
   .shot,.shot2{transform:none}
+  .tab{flex-direction:column;justify-content:center;gap:6px;padding:10px 6px;font-size:15px;text-align:center;line-height:1.15}
 }
 @media (max-width:560px){
-  .tabs{gap:8px}
-  .tab{flex-direction:column;justify-content:center;gap:6px;padding:10px 6px;font-size:13px;text-align:center;line-height:1.15}
+  .tabs{gap:8px;flex-wrap:wrap}
+  .tab{flex:1 1 30%;font-size:13px}
   .tab img{width:44px;height:44px}
   body{font-size:17px}
   .grid,.lands{grid-template-columns:1fr}
