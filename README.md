@@ -34,6 +34,7 @@ Other files:
 - **The games link only to this website.** The children's games link to `privacy.html` and the site itself, behind a parent lock. Protocol: Purge also links to `support.html`, `terms.html` and `help/purge/`. Keep those addresses working.
 - **American spelling and dates**, for example "color", "license" and "December 16, 2026".
 - **Name the company as 2 Brothers Games LLC.** Contact email: hello@2brothersgames.com.
+- **Only the children's games say who they are for.** Don't describe Protocol: Purge or Sinbreaker as "for older players" or "scary" on their pages or `about.html`. The privacy policy and terms still explain it where the rules for children's games matter.
 - **Write for parents.** Keep it warm and plain, and make sure each page reads well on a phone, an iPad and a computer.
 
 ## When the apps are live
