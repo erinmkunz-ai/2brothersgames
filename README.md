@@ -21,8 +21,8 @@ Other files:
 
 - `style.css`: the look of every page
 - `img/`: screenshots, app icons and the 2 Brothers Games logo (`logo-stacked.svg`, `logo-horizontal.svg`)
-- `video/`: a short clip of real play for each game page, with the still picture shown before it plays. The clips have no sound track
-- `clips.js`: plays a clip while it is on screen and pauses it when scrolled away. It does nothing else, and leaves the clip waiting for a tap when the device is set to reduce motion
+- `video/`: a short clip of real play for each game page, with the still picture shown before it plays. The clips have no sound track. `sinbreaker-trailer.mp4` is the exception: it is the Sinbreaker trailer, with sound, also on our YouTube channel
+- `clips.js`: plays a clip while it is on screen and pauses it when scrolled away. It does nothing else, and leaves the clip waiting for a tap when the device is set to reduce motion. It skips videos without the `muted` attribute, so the trailer only plays when tapped
 - `apple-touch-icon.png`: the icon used when the site is saved to a home screen
 
 ## Rules for the site
